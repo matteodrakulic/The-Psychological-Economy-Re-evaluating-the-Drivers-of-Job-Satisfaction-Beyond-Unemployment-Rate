@@ -1,0 +1,8 @@
+# Ignore large data files
+data/GSS_stata/*.dta
+data/GSS_stata/*.pdf
+data/GSS_stata/*.txt
+data/SeriesReport-20251121130904_c93102.xlsx
+*.ipynb_checkpoints/
+__pycache__/
+*.pyc
